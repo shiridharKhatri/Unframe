@@ -68,16 +68,20 @@ h3 { font-weight: 500; }
 .bar-height { color: var(--sun); font-weight: 600; opacity: 0; transition: opacity var(--time-quick); }
 .bar[data-past] .bar-height { opacity: 1; }
 
-/* opening */
+/* opening. The browser holds the stage while the track scrolls past; without the scene the track is no taller than the stage. */
+.opening-track:has(> [data-uf-scene]) { height: 290vh; height: 290svh; }
+.opening-track > [data-uf-scene] { position: sticky; top: 0; }
 .opening { position: relative; height: 100vh; height: 100svh; min-height: 34rem; overflow: hidden; background: #86aacb; color: var(--snow); isolation: isolate; --accent: var(--sun); }
 .sky, .sky > *, .plane, .plane > * { position: absolute; inset: 0; width: 100%; height: 100%; }
 .sky { background: linear-gradient(#4f82b4, #94b4cf 46%, #d6d6cf 72%); }
 .sky-glow { background: linear-gradient(#5d86b0, #a9bccd 38%, #f3cfa9 64%, #eeaf6f 80%); }
 .sky-night { background: linear-gradient(#020c14, #07202f 55%, #123447 80%); opacity: 0; }
 .stars { opacity: 0; fill: #eaf6ff; }
+.sky-night, .sky-glow, .stars, .dark, .plane-night, .opening-title { will-change: transform, opacity; }
 .plane { transform-origin: 48% 62%; will-change: transform; pointer-events: none; }
 .plane-front { transform-origin: 40% 70%; }
-.plane img { object-fit: cover; object-position: 50% 100%; max-width: none; }
+.plane img, .plane-night { object-fit: cover; object-position: 50% 100%; max-width: none; }
+[data-uf-scene] .plane img:not([data-copied]) { filter: brightness(0.34); }
 /* Every plane is as tall as its picture needs, never cropped at the top. The far ones are placed by the summit, which is 11.5% down
    the picture; the near ones stand on the bottom edge and sink a little on wide screens, so they never hide the mountain. */
 .opening { --tall: max(100svh, 65.4vw); --summit: 22svh; }
@@ -232,6 +236,7 @@ h3 { font-weight: 500; }
   .bar-name { font-size: 0; }
   .bar nav { gap: clamp(0.7rem, 3.4vw, 1.4rem); }
   .bar-height { position: absolute; left: calc(var(--edge) + 2.6rem); bottom: 0.95rem; line-height: 1.6; }
+  .opening-track:has(> [data-uf-scene]) { height: 210vh; height: 210svh; }
   .opening { --summit: 27svh; }
   .opening-title { inset: 17svh 0 auto; }
   .opening-foot { gap: 0.6rem; }

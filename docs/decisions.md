@@ -51,9 +51,9 @@ Last full run: 24 December 2026, macOS, Node 22.19.
 | Unit tests | 51 of 51 |
 | Links, anchors, pictures and commands in the documentation | no problems |
 | Real installs into temporary projects | 8 of 8, one of them after the source folder was gone |
-| Effects in Chromium and WebKit, desktop, phone and reduced motion | 91 of 91 in each of five setups |
+| Effects in Chromium and WebKit, desktop, phone and reduced motion | 92 of 92 in each of five setups |
 | Nine pages of six sites at nine widths, keyboard, reduced motion, fast scrolling | no failures |
-| Visitor journeys on those pages | 34 of 34 |
+| Visitor journeys on those pages | 35 of 35 |
 | Page with planted patterns | all 12 found |
 | Page without them | none reported |
 

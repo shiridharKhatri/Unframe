@@ -149,6 +149,19 @@ const JOURNEYS = {
     },
   },
   'examples/himalayan-expedition': {
+    async 'the browser holds the opening, and no filter runs in it'(page) {
+      await page.waitForFunction(() => document.querySelectorAll('.plane img[data-copied]').length === 5);
+      for (const at of [0.4, 1, 1.6]) {
+        await page.evaluate((y) => scrollTo({ top: innerHeight * y, behavior: 'instant' }), at);
+        await page.waitForTimeout(120);
+        const state = await page.evaluate(() => {
+          const stage = document.querySelector('.opening');
+          return { top: Math.round(stage.getBoundingClientRect().top), position: getComputedStyle(stage).position, filters: [...stage.querySelectorAll('*')].filter((n) => getComputedStyle(n).filter !== 'none').length };
+        });
+        need(state.top === 0 && state.position === 'sticky' && state.filters === 0, `at ${at} screens: ${JSON.stringify(state)}`);
+      }
+      await page.evaluate(() => scrollTo({ top: 0, behavior: 'instant' }));
+    },
     async 'the night turns into day and back'(page) {
       const night = () => page.evaluate(() => Number(getComputedStyle(document.querySelector('.sky-night')).opacity));
       need((await night()) > 0.95, 'does not start at night');

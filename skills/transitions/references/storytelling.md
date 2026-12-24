@@ -23,7 +23,7 @@ Rules that keep a story readable:
 | Scene | Function | Note |
 |---|---|---|
 | Sticky picture, moving steps | `stepScene` | The safest scene. Start here |
-| Pinned timeline with labels | `gsapStory` | When several things overlap in time |
+| Pinned timeline with labels | `gsapStory` with `track` and a sticky stage | When several things overlap in time |
 | Sideways hall | `horizontalTrack` | Section height equals track width, so speed stays natural. Native swipe on touch |
 | Growing window | `expandFrame` | Uses `clip-path`, no reflow |
 | Sheets over sheets | `stackSheets` | Skips sheets taller than the screen |

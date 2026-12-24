@@ -14,6 +14,8 @@ Targets for real visitors at the 75th percentile: LCP 2.5s, INP 200ms, CLS 0.1. 
 - `transform` and `opacity` run on the compositor. `clip-path` and `filter` repaint, so keep areas small. Never animate layout properties in a loop.
 - `will-change` only while something moves, on a handful of elements.
 - Read layout first, then write. The engine's shared scroll loop does both in order.
+- To darken or tint a large picture while scrolling, do not animate `filter`: it is worked out again on every frame for every layer. Lay a finished dark copy over it and fade that copy's `opacity`.
+- Hold a stage with `position: sticky` in a taller parent, not by script. A scripted pin can jump where it starts and ends.
 - Large blurs and `backdrop-filter` on scrolling content are expensive on phones.
 - Stop everything offscreen and in hidden tabs.
 - Look at frame times on a mid-range phone, or with 4x CPU throttling. Desktop numbers hide problems.

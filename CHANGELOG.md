@@ -6,8 +6,13 @@ Notable changes, in the style of [Keep a Changelog](https://keepachangelog.com/e
 
 First public version, 0.1.0 in `package.json`. Nothing has been tagged or published to npm.
 
+### Fixed
+
+- The opening of the Himalayan expedition stuttered on large windows. The browser now holds the stage, and dawn fades a finished night picture instead of running five filters
+
 ### Added
 
+- `gsapStory` takes `track`, for a stage held by `position: sticky`
 - Fifteen skills, built from shared sources so that each installs alone
 - Design engine with seeds, clash rules, storyboards and design tokens
 - Local design memory with comparison, remix, export and import
