@@ -1,0 +1,47 @@
+# Dependencies and builds. `skills/` is generated too, but it is what the installer reads, so it is tracked.
+node_modules/
+dist/
+*.tsbuildinfo
+
+# Tests and coverage
+test-results/
+playwright-report/
+blob-report/
+coverage/
+
+# Logs and temporary files
+*.log
+*.tmp
+tmp/
+.cache/
+
+# Secrets
+.env*
+!.env.example
+*.pem
+*.key
+
+# Private to one computer: design memory, agent sessions, notes, installed skills
+.unframe/
+.claude/
+.codex/
+.agents/
+.impeccable/
+skills-lock.json
+PROGRESS.md
+
+# Raw recordings. The finished files live in assets/demos.
+recordings/
+*.mov
+*.raw.*
+
+# Blender and Python
+*.blend1
+__pycache__/
+
+# Editors and systems
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db

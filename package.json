@@ -1,0 +1,74 @@
+{
+  "name": "unframe",
+  "version": "0.1.0",
+  "private": true,
+  "description": "An open-source creative development skill that brings art direction, distinctive interfaces, cinematic motion, animated iconography and visual quality checks to AI coding agents.",
+  "license": "MIT",
+  "author": "Shiridhar Khatri",
+  "homepage": "https://github.com/shiridharKhatri/Unframe#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/shiridharKhatri/Unframe.git"
+  },
+  "bugs": {
+    "url": "https://github.com/shiridharKhatri/Unframe/issues"
+  },
+  "keywords": [
+    "agent-skills",
+    "ai-agents",
+    "claude-code",
+    "codex",
+    "cursor",
+    "web-design",
+    "creative-development",
+    "motion",
+    "parallax",
+    "design-systems"
+  ],
+  "type": "module",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "bin": {
+    "unframe": "./packages/cli/unframe.mjs"
+  },
+  "workspaces": [
+    "examples/*",
+    "showcase"
+  ],
+  "scripts": {
+    "build": "node scripts/build-skills.mjs",
+    "validate": "node scripts/validate.mjs",
+    "test": "node --test --test-concurrency=8 \"tests/unit/*.test.mjs\"",
+    "test:diversity": "node scripts/diversity.mjs",
+    "test:install": "node scripts/test-install.mjs",
+    "test:browser": "node scripts/test-browser.mjs",
+    "test:all": "npm run build && npm run validate && npm run check:docs && npm test && npm run test:diversity && npm run test:install && npm run test:browser",
+    "build:sites": "node scripts/build-sites.mjs",
+    "dev": "node scripts/build-sites.mjs --examples && npm run dev --workspace showcase",
+    "dev:himalaya": "npm run dev --workspace examples/himalayan-expedition",
+    "dev:photography": "npm run dev --workspace examples/photography-portfolio",
+    "dev:tasks": "npm run dev --workspace examples/productivity-dashboard",
+    "dev:one-brief": "npm run dev --workspace examples/one-brief",
+    "dev:before-after": "npm run dev --workspace examples/before-after",
+    "demos:record": "node scripts/record.mjs",
+    "demos:edit": "node scripts/edit-demos.mjs",
+    "demos:stills": "node scripts/screenshots.mjs",
+    "check:docs": "node scripts/check-docs.mjs",
+    "unframe": "node packages/cli/unframe.mjs"
+  },
+  "devDependencies": {
+    "@react-three/fiber": "^9.8.2",
+    "@vitejs/plugin-react": "^6.4.0",
+    "gsap": "^3.15.1",
+    "kubai-icons": "^0.33.1",
+    "kubai-icons-react": "^0.33.1",
+    "lenis": "^1.3.32",
+    "motion": "^15.0.3",
+    "playwright": "1.65.2",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "three": "^0.188.0",
+    "vite": "^8.4.5"
+  }
+}
