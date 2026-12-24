@@ -1,0 +1,12 @@
+export const plates = [
+  { id: 'three-pears', name: 'Three pears, one fallen', size: [1500, 1900], alt: 'A green and a yellow pear stand on a clay block. A third lies on the blue floor beside it.', kind: 'Fruit', light: 'Low, from the left', note: 'I set up three standing pears. One rolled off the block while I was reading the meter, and the picture was suddenly finished.' },
+  { id: 'citrus', name: 'Oranges at noon', size: [1600, 1600], alt: 'Cut and whole oranges on a deep blue table, seen from above, with long hard shadows.', kind: 'Fruit', light: 'Hard, from the left', note: 'The shadows are longer than the fruit is wide. I moved the plate out of the frame until only its edge still held the corner.' },
+  { id: 'stair-and-shadow', name: 'Stair without a house', size: [1500, 2000], alt: 'A clay-red stair climbs along a wall of the same colour towards a blue pillar.', kind: 'Building', light: 'High, from the left', note: 'A stair is a sundial with too many hands. This one tells the time for about eleven minutes a day.' },
+  { id: 'folded-paper', name: 'Two folds', size: [1900, 1300], alt: 'A tall white fan of folded paper, a smaller blue one, and a rust-red ball.', kind: 'Paper', light: 'Very low, from the left', note: 'One sheet each, no glue. Paper starts to open again as soon as you let go, so there is a small stone behind the blue one.' },
+  { id: 'glass-and-water', name: 'Glass, holding a flower up', size: [1500, 1900], alt: 'A red flower in a clear cylinder beside a blue bottle and an amber cup.', kind: 'Glass', light: 'Soft, from the right', note: 'The clear glass is the hard one. You only see it because something dark stands just outside the frame.' },
+  { id: 'arches', name: 'Four arches, one drum', size: [1400, 1900], alt: 'Four pale arches in a row lead to a blue wall. A clay drum stands near the end.', kind: 'Building', light: 'From behind the camera', note: 'You walk through this picture before you look at it. The drum is there to slow you down.' },
+  { id: 'bread-and-cloth', name: 'Bread before anyone is up', size: [2000, 1400], alt: 'A scored loaf, three dark figs and a blue cup on a creased white cloth.', kind: 'Table', light: 'One window, top left', note: 'Everything here was eaten by nine. The creases in the cloth are from the drawer and I left them in.' },
+];
+export const src = (id, w) => `./images/${id}-${w}.webp`;
+export const large = (p) => (p.size[0] > p.size[1] ? 1900 : 1400);
+export const small = (p) => (p.size[0] > p.size[1] ? 950 : 700);
