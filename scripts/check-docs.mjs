@@ -27,6 +27,15 @@ const exists = (target) => {
   return true;
 };
 
+/** Pages of the live site. It answers unknown addresses with its home page, so only the title proves that a page is there. */
+const LIVE = 'https://unframe-48j.pages.dev/';
+const titleOf = (html) => html.match(/<title>([^<]*)/)?.[1];
+const livePage = (url) => {
+  const inside = decodeURI(url.slice(LIVE.length).split('#')[0]);
+  const file = path.join(root, inside || 'showcase', 'index.html');
+  return exists(file) ? titleOf(fs.readFileSync(file, 'utf8')) : null;
+};
+
 let links = 0;
 for (const [page, body] of text) {
   const plain = prose(body).replace(/`[^`\n]*`/g, (code) => (code.includes('](') ? '' : code));
@@ -35,6 +44,7 @@ for (const [page, body] of text) {
     links++;
     if (/^https?:/.test(target)) {
       external.set(target, page);
+      if (target.startsWith(LIVE) && !livePage(target)) problems.push(`${page}: ${target} is not a page of the live site`);
       const mirrored = target.match(/^https:\/\/cdn\.jsdelivr\.net\/gh\/shiridharKhatri\/Unframe@main\/(.+)$/);
       if (mirrored && !exists(path.join(root, mirrored[1]))) problems.push(`${page}: ${target} mirrors a file that does not exist`);
       continue;
@@ -85,6 +95,7 @@ if (process.argv.includes('--external')) {
       try {
         const answer = await fetch(url, { redirect: 'follow', signal: AbortSignal.timeout(15000), headers: { 'user-agent': 'Mozilla/5.0 link check' } });
         if (answer.status === 404 || answer.status === 410 || answer.status >= 500) problems.push(`${page}: ${url} answers ${answer.status}`);
+        else if (url.startsWith(LIVE) && titleOf(await answer.text()) !== livePage(url)) problems.push(`${page}: ${url} shows another page`);
         else if (!answer.ok) console.log(`note ${url} answers ${answer.status}, look by hand`);
       } catch (error) {
         problems.push(`${page}: ${url} cannot be reached (${error.cause?.code ?? error.name})`);

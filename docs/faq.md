@@ -1,5 +1,8 @@
 # FAQ
 
+**Can I see results before installing?**
+Yes. The [showcase](https://unframe-48j.pages.dev/) and all [example sites](examples.md) are online.
+
 **Is this a component library or a template?**
 Neither. It is instructions, data and small scripts for your coding agent. What it builds is ordinary code in your project.
 

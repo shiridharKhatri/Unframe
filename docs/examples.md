@@ -2,16 +2,18 @@
 
 Five projects and a showcase, all real sites built with the skills’ own parts. The companies and people are invented. The pictures were modelled and rendered for this repository.
 
-| Example | Seed | Shows | Run it |
-|---|---|---|---|
-| [Himalayan expedition](../examples/himalayan-expedition) | 31, Night and Day / Ascent / Cartographic | Five depth layers from night to dawn, a pinned route map, a packing list, GSAP | `npm run dev:himalaya` |
-| [Still life photographer](../examples/photography-portfolio) | 3, Long Exposure / Catalogue Walk / Editorial Broadside | Gallery, full-screen viewer, a slider between two lights | `npm run dev:photography` |
-| [Workshop planner](../examples/productivity-dashboard) | 39, Working Demo / Task Loop / Scandinavian Utility | A quiet tool: plain-language entry, capacity, reordering, undo, local data | `npm run dev:tasks` |
-| [One brief, three sites](../examples/one-brief) | 151, 18 and 141 | The same sentence as a film, a magazine and a map | `npm run dev:one-brief` |
-| [Before and after](../examples/before-after) | 16, Ingredients First / Question and Evidence / Swiss International | A generic page and its redesign on the same logic | `npm run dev:before-after` |
-| [Showcase](../showcase) | any | A page that redesigns itself by seed, a motion playground, the manual | `npm run dev` |
+| Example | Live | Seed | Shows | Run it |
+|---|---|---|---|---|
+| [Himalayan expedition](../examples/himalayan-expedition) | [Open](https://unframe-48j.pages.dev/examples/himalayan-expedition/) | 31, Night and Day / Ascent / Cartographic | Five depth layers from night to dawn, a pinned route map, a packing list, GSAP | `npm run dev:himalaya` |
+| [Still life photographer](../examples/photography-portfolio) | [Open](https://unframe-48j.pages.dev/examples/photography-portfolio/) | 3, Long Exposure / Catalogue Walk / Editorial Broadside | Gallery, full-screen viewer, a slider between two lights | `npm run dev:photography` |
+| [Workshop planner](../examples/productivity-dashboard) | [Open](https://unframe-48j.pages.dev/examples/productivity-dashboard/) | 39, Working Demo / Task Loop / Scandinavian Utility | A quiet tool: plain-language entry, capacity, reordering, undo, local data | `npm run dev:tasks` |
+| [One brief, three sites](../examples/one-brief) | [Film](https://unframe-48j.pages.dev/examples/one-brief/cinematic/), [magazine](https://unframe-48j.pages.dev/examples/one-brief/magazine/), [map](https://unframe-48j.pages.dev/examples/one-brief/topographic/) | 151, 18 and 141 | The same sentence as a film, a magazine and a map | `npm run dev:one-brief` |
+| [Before and after](../examples/before-after) | [Before](https://unframe-48j.pages.dev/examples/before-after/before/), [after](https://unframe-48j.pages.dev/examples/before-after/after/) | 16, Ingredients First / Question and Evidence / Swiss International | A generic page and its redesign on the same logic | `npm run dev:before-after` |
+| [Showcase](../showcase) | [Open](https://unframe-48j.pages.dev/) | any | A page that redesigns itself by seed, a motion playground, the manual | `npm run dev` |
 
-Run `npm install` once in the root first. `npm run dev` builds the examples and opens the showcase at http://localhost:5180 with all of them inside.
+All of them are online at [unframe-48j.pages.dev](https://unframe-48j.pages.dev/), nothing to install.
+
+To run them on your own computer, run `npm install` once in the root first. `npm run dev` builds the examples and opens the showcase at http://localhost:5180 with all of them inside.
 
 ## How they were made
 

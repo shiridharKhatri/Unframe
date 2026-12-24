@@ -1,6 +1,6 @@
 # Quick start
 
-From nothing to a first site. You need an AI coding agent and [Node.js](https://nodejs.org). The current installer asks for Node 22.20 or later; run `node --version` to see yours.
+From nothing to a first site. To see what comes out before you install anything, open the [live demo](https://unframe-48j.pages.dev/). You need an AI coding agent and [Node.js](https://nodejs.org). The current installer asks for Node 22.20 or later; run `node --version` to see yours.
 
 **1. Open a project.** A new empty folder is fine. So is an existing site: commit your work first, so that you can go back.
 

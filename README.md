@@ -18,6 +18,8 @@
   <a href="package.json"><img src="https://img.shields.io/badge/node-%E2%89%A5%2020.11-15171a" alt="Node 20.11 or later" /></a>
 </p>
 
+<h3 align="center"><a href="https://unframe-48j.pages.dev/">Live Demo: unframe-48j.pages.dev</a></h3>
+
 <p align="center">
   <a href="https://cdn.jsdelivr.net/gh/shiridharKhatri/Unframe@main/assets/demos/unframe-showreel.mp4"><img src="assets/demos/unframe-showreel.gif" width="860" alt="A mountain film, a printed magazine, a contour map, a still life gallery, a tool wall and a planner, all recorded from sites in this repository" /></a>
   <br />
@@ -35,6 +37,7 @@ Then ask your agent, in your own words:
 ```
 
 <p align="center">
+  <a href="https://unframe-48j.pages.dev/">Live demo</a> ·
   <a href="#install">Install</a> ·
   <a href="docs/quick-start.md">First site in ten minutes</a> ·
   <a href="#commands">Commands</a> ·
@@ -59,6 +62,7 @@ It is a set of plain [Agent Skills](https://agentskills.io): text, data and smal
 |:---:|:---:|:---:|
 | <img src="assets/comparisons/nepal-a-cinematic.webp" alt="The word Nepal stands behind a snow peak at dawn, two walkers in front" /> | <img src="assets/comparisons/nepal-b-magazine.webp" alt="A pale magazine cover with a large serif headline above prayer flags" /> | <img src="assets/comparisons/nepal-c-topographic.webp" alt="A dark green contour map with a yellow route and a height slider" /> |
 | <img src="assets/comparisons/nepal-a-section.webp" alt="A torn band of olive green with the word Grass and a running altitude" /> | <img src="assets/comparisons/nepal-b-section.webp" alt="A text column beside a tall photograph, chapter names above" /> | <img src="assets/comparisons/nepal-c-section.webp" alt="The map has moved to High Camp and shows its description" /> |
+| [Open the film](https://unframe-48j.pages.dev/examples/one-brief/cinematic/) | [Open the magazine](https://unframe-48j.pages.dev/examples/one-brief/magazine/) | [Open the map](https://unframe-48j.pages.dev/examples/one-brief/topographic/) |
 | `--seed 151` | `--seed 18` | `--seed 141` |
 
 <details>
@@ -89,7 +93,7 @@ npm run unframe -- generate "Create a premium trekking website for Nepal." --see
   <a href="https://cdn.jsdelivr.net/gh/shiridharKhatri/Unframe@main/assets/demos/before-after.mp4"><img src="assets/demos/before-after.gif" width="860" alt="Left, a generic page with purple gradients and identical cards. Right, the same tool library as a wall of drawn tools. The same tool is searched and reserved on both sides" /></a>
 </p>
 
-A neighbourhood tool library, redesigned. Search, filters, reservations and the three-tool limit run on [the same file](examples/before-after/src/useLibrary.js) in both versions, and the same test passes on both. We wrote the page on the left ourselves, as the kind of page this project is against.
+A neighbourhood tool library, redesigned. Search, filters, reservations and the three-tool limit run on [the same file](examples/before-after/src/useLibrary.js) in both versions, and the same test passes on both. We wrote the page on the left ourselves, as the kind of page this project is against. Try both: [before](https://unframe-48j.pages.dev/examples/before-after/before/) and [after](https://unframe-48j.pages.dev/examples/before-after/after/).
 
 ## Motion and parallax
 
@@ -207,9 +211,9 @@ A seed fixes the direction, not the code. Two agents with the same seed get the 
 | | |
 |:---:|:---:|
 | <img src="assets/screenshots/expedition-hero.webp" alt="Manaslu at first light, the name behind the peak and forest in front" /> | <img src="assets/screenshots/photography-hero.webp" alt="Things that hold still, set in blue and brown around a still life of vases" /> |
-| **[Himalayan expedition](examples/himalayan-expedition)** Night to dawn in five layers, route map, packing list | **[Still life photographer](examples/photography-portfolio)** Seven plates, a viewer, morning and evening light |
+| **[Himalayan expedition](examples/himalayan-expedition)** Night to dawn in five layers, route map, packing list<br />[Open live](https://unframe-48j.pages.dev/examples/himalayan-expedition/) | **[Still life photographer](examples/photography-portfolio)** Seven plates, a viewer, morning and evening light<br />[Open live](https://unframe-48j.pages.dev/examples/photography-portfolio/) |
 | <img src="assets/screenshots/dashboard-main.webp" alt="Benchday, a day planner for a workshop in olive and orange" /> | <img src="assets/screenshots/showcase-home.webp" alt="The showcase in pink and red, dressed by seed 4" /> |
-| **[Workshop planner](examples/productivity-dashboard)** Plain-language entry, capacity warnings, reordering, local data | **[Showcase](showcase)** Redesigns itself by seed, tries every effect |
+| **[Workshop planner](examples/productivity-dashboard)** Plain-language entry, capacity warnings, reordering, local data<br />[Open live](https://unframe-48j.pages.dev/examples/productivity-dashboard/) | **[Showcase](showcase)** Redesigns itself by seed, tries every effect<br />[Open live](https://unframe-48j.pages.dev/) |
 
 <details>
 <summary><b>More screenshots</b></summary>
@@ -229,7 +233,7 @@ They hold up on phones, where parallax gets shorter and pinned scenes let go:
   <a href="https://cdn.jsdelivr.net/gh/shiridharKhatri/Unframe@main/assets/demos/mobile-preview.mp4"><img src="assets/demos/mobile-preview.gif" width="640" alt="The expedition, the map and the tool wall on phone screens" /></a>
 </p>
 
-Run them yourself:
+Run them on your own computer:
 
 ```bash
 git clone https://github.com/shiridharKhatri/Unframe.git

@@ -1,6 +1,6 @@
 # Kubai Icons
 
-Interface icons come from [Kubai Icons](https://icons.kubai.design/) only. Unframe checks every name against the installed package, because a guessed name breaks the build.
+Interface icons come from [Kubai Icons](https://icons.kubai.design/) only. Unframe checks every name against the installed package, because a guessed name breaks the build. The [live showcase](https://unframe-48j.pages.dev/) has a sheet of them to try.
 
 Install it in a React project:
 
