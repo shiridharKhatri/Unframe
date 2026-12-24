@@ -42,7 +42,7 @@ Edit the sources, then run `npm run build`. Never edit `skills/`.
 | `npm test` | unit tests |
 | `npm run test:diversity` | 360 directions in three briefs |
 | `npm run test:install` | real installs into temporary projects |
-| `npm run test:browser` | every effect in Chromium and WebKit, then all sites; `-- --effects`, `-- --sites`, `-- --only name` |
+| `npm run test:browser` | every effect in Chromium and WebKit, then all sites; `-- --effects`, `-- --sites`, `-- --only name`, and `-- --slow 3` for a slower processor |
 | `npm run check:docs` | links, anchors, pictures and commands in the documentation |
 | `npm run test:all` | all of the above |
 | `npm run dev` | the showcase |

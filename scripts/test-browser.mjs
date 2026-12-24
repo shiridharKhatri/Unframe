@@ -8,6 +8,7 @@ import { GPU } from './gpu.mjs';
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const args = process.argv.slice(2);
 const option = (name) => (args.includes(name) ? args[args.indexOf(name) + 1] : undefined);
+const SLOW = Number(option('--slow') ?? 1); // --slow 4: a processor four times slower, to find checks that depend on speed
 const { chromium, webkit } = await import('playwright');
 const { createServer } = await import('vite');
 const react = (await import('@vitejs/plugin-react')).default;
@@ -41,6 +42,7 @@ async function effects() {
         const session = await browser.newContext({ viewport: { width: 1280, height: 800 }, ...context });
         const page = await session.newPage();
         page.on('pageerror', (e) => errors.push(String(e)));
+        if (SLOW > 1 && type === chromium) await (await session.newCDPSession(page)).send('Emulation.setCPUThrottlingRate', { rate: SLOW });
         await page.goto(url);
         await page.waitForFunction('window.ready', null, { timeout: 60000 });
         const part = await page.evaluate((o) => window.runAll(o), { only: option('--only'), shard, shards });

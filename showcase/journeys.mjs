@@ -57,7 +57,8 @@ export default ({ need, until, text, scrollToNode }) => ({
     },
     async 'commands are put together and really copied'(page, context) {
       await context.grantPermissions(['clipboard-read', 'clipboard-write']);
-      await page.locator('.skills input[value="audit"]').check({ force: true });
+      await page.locator('.skills label', { has: page.locator('input[value="audit"]') }).click();
+      need(await page.locator('.skills input[value="audit"]').isChecked(), 'the skill is not chosen');
       await page.getByLabel('In your words').fill('Our booking page');
       await page.getByLabel('Your agent').selectOption('codex');
       await page.getByLabel('--minimal').check();

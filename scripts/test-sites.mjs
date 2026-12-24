@@ -1,6 +1,7 @@
 // Browser checks for the built sites: the quality engine at nine widths, then the things a visitor can do.
-// Usage: npm run test:browser -- --sites [--site text] [--built] [--shots]
+// Usage: npm run test:browser -- --sites [--site text] [--built] [--shots] [--slow 4]
 import fs from 'node:fs';
+import os from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { chromium } from 'playwright';
@@ -9,11 +10,13 @@ import { PAGES, SITES, buildSites } from './build-sites.mjs';
 import { serve } from './serve.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+/** --slow 4 makes the processor four times slower, to find checks that depend on speed. */
+const SLOW = process.argv.includes('--slow') ? Number(process.argv[process.argv.indexOf('--slow') + 1]) : 1;
 const need = (value, message) => {
   if (!value) throw new Error(message);
 };
 const until = async (fn, message, time = 4000) => {
-  const end = Date.now() + time;
+  const end = Date.now() + time * SLOW;
   while (Date.now() < end) {
     if (await fn()) return;
     await new Promise((r) => setTimeout(r, 60));
@@ -305,7 +308,8 @@ export async function testSites(args = []) {
       Object.entries(JOURNEYS[site] ?? {}).map(async ([name, run]) => {
         const context = await browser.newContext({ viewport: { width: 1280, height: 800 } });
         const page = await context.newPage();
-        page.setDefaultTimeout(8000);
+        page.setDefaultTimeout(SLOW > 1 ? 20000 : 8000);
+        if (SLOW > 1) await (await context.newCDPSession(page)).send('Emulation.setCPUThrottlingRate', { rate: SLOW });
         const errors = [];
         page.on('pageerror', (e) => errors.push(e.message));
         try {
@@ -349,7 +353,11 @@ export async function testSites(args = []) {
     for (const n of result.notes) console.log(`note ${site} at ${n.where}: ${n.check}: ${n.detail.slice(0, 260)}`);
   };
   const sites = SITES.flatMap((site) => (PAGES[site] ?? ['']).map((page) => ({ id: page ? `${site}/${page}` : site, dir: path.join(root, site, 'dist'), page: page && `${page}/` }))).filter((s) => s.id.includes(pick));
-  await Promise.all([...(pick ? [] : [checkFixtures()]), ...sites.map(play)]);
+  // every site opens a page per journey, so a small machine takes fewer sites at a time
+  const jobs = [...(pick ? [] : [checkFixtures]), ...sites.map((s) => () => play(s))];
+  await Promise.all(Array.from({ length: Math.max(1, Math.floor(os.availableParallelism() / 3 / SLOW)) }, async () => {
+    while (jobs.length) await jobs.shift()();
+  }));
   // two at a time: a larger crowd would spoil frame times
   for (let i = 0; i < sites.length; i += 2) await Promise.all(sites.slice(i, i + 2).map(inspect));
   return { report, failed };
