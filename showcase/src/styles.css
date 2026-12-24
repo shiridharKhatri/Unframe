@@ -148,7 +148,7 @@ input[type='range'] { width: 100%; min-height: 2.75rem; accent-color: currentCol
 .examples li a:hover .example-name { text-decoration: underline; text-decoration-thickness: 4px; }
 .examples li p { max-width: 56ch; margin-top: 0.4rem; }
 .trio { margin: 0 var(--edge) clamp(4rem, 9vw, 8rem); }
-.trio h3 { font: inherit; font-family: var(--font-display); font-size: var(--t-h3); line-height: 1.1; }
+.trio h3 { font: inherit; font-family: var(--display); font-weight: 700; letter-spacing: var(--track); font-size: var(--t-h3); line-height: 1.1; }
 .trio > p { max-width: 60ch; margin-top: 0.6rem; }
 .trio ul { list-style: none; margin: 1.6rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.4rem; }
 .trio img { width: 100%; height: auto; display: block; }

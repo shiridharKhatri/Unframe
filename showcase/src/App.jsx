@@ -21,6 +21,11 @@ const seedFromAddress = () => {
   const n = Number(new URLSearchParams(location.search).get('seed'));
   return Number.isInteger(n) && n > 0 && n < 10_000_000 ? n : START;
 };
+/** The typefaces of the design that the page starts in. */
+export const firstFonts = () => {
+  const { type } = make(own, seedFromAddress());
+  return Promise.all([font(type.display), font(type.text)]);
+};
 const wearOnRoot = (d) => {
   const root = document.documentElement;
   for (const [k, v] of Object.entries(dress(d, stack))) root.style.setProperty(k, v);

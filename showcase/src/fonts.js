@@ -76,7 +76,7 @@ export function font(family) {
     asked.set(family, load[family]().then(() => {
       // variable packages register the family as "Name Variable"
       const names = [family, `${family} Variable`];
-      return Promise.all(names.map((n) => document.fonts.load(`400 24px "${n}"`, 'Unframe').catch(() => []))); 
+      return Promise.all(names.flatMap((n) => [400, 700].map((w) => document.fonts.load(`${w} 24px "${n}"`, 'Unframe').catch(() => []))));
     }).catch(() => {}));
   }
   return Promise.race([asked.get(family), new Promise((r) => setTimeout(r, 2000))]);

@@ -1,6 +1,6 @@
 import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
-import App from './App.jsx';
+import App, { firstFonts } from './App.jsx';
 import Poster from './Poster.jsx';
 import { dress, make, subjects } from './engine.js';
 import { font, stack } from './fonts.js';
@@ -19,9 +19,10 @@ if (subject) {
   font(direction.type.text);
   root.render(<main style={{ position: 'fixed', inset: 0 }}><Poster direction={direction} subject={subject} style={dress(direction, stack)} heading="h1" eager /></main>);
 } else {
-  root.render(
+  // giant type moves everything below it when it arrives late, so it comes first. After 0.8 s the page starts without it.
+  Promise.race([firstFonts(), new Promise((r) => setTimeout(r, 800))]).then(() => root.render(
     <StrictMode>
       <App />
     </StrictMode>,
-  );
+  ));
 }
