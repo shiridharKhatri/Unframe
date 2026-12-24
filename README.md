@@ -14,7 +14,7 @@
   <a href="LICENSE"><img src="https://img.shields.io/github/license/shiridharKhatri/Unframe?color=ef5b25" alt="Licence" /></a>
   <a href="https://github.com/shiridharKhatri/Unframe/actions/workflows/ci.yml"><img src="https://github.com/shiridharKhatri/Unframe/actions/workflows/ci.yml/badge.svg?branch=main" alt="CI status" /></a>
   <a href="https://github.com/shiridharKhatri/Unframe/commits/main"><img src="https://img.shields.io/github/last-commit/shiridharKhatri/Unframe?color=15171a" alt="Last commit" /></a>
-  <a href="https://github.com/shiridharKhatri/Unframe/stargazers"><img src="https://img.shields.io/github/stars/shiridharKhatri/Unframe?color=15171a" alt="GitHub stars" /></a>
+  <a href="https://github.com/shiridharKhatri/Unframe"><img src="https://img.shields.io/github/stars/shiridharKhatri/Unframe?color=15171a" alt="GitHub stars" /></a>
   <a href="package.json"><img src="https://img.shields.io/badge/node-%E2%89%A5%2020.11-15171a" alt="Node 20.11 or later" /></a>
 </p>
 
