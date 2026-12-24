@@ -19,9 +19,9 @@
 </p>
 
 <p align="center">
-  <a href="assets/demos/unframe-showreel.mp4"><img src="assets/demos/unframe-showreel.gif" width="860" alt="A mountain film, a printed magazine, a contour map, a still life gallery, a tool wall and a planner, all recorded from sites in this repository" /></a>
+  <a href="https://cdn.jsdelivr.net/gh/shiridharKhatri/Unframe@main/assets/demos/unframe-showreel.mp4"><img src="assets/demos/unframe-showreel.gif" width="860" alt="A mountain film, a printed magazine, a contour map, a still life gallery, a tool wall and a planner, all recorded from sites in this repository" /></a>
   <br />
-  <sub>Everything here is a running site from this repository. <a href="assets/demos/unframe-showreel.mp4">Watch the full film</a> (34 s, silent).</sub>
+  <sub>Everything here is a running site from this repository. <a href="https://cdn.jsdelivr.net/gh/shiridharKhatri/Unframe@main/assets/demos/unframe-showreel.mp4">Watch the full film</a> (34 s, silent). Click any preview below to see its film.</sub>
 </p>
 
 ```bash
@@ -77,7 +77,7 @@ It is a set of plain [Agent Skills](https://agentskills.io): text, data and smal
 
 </details>
 
-How this was made, so that nobody has to guess: the three directions came out of the generator. We picked these three seeds from 160 because we wanted a film, a magazine and a map. Words, prices and pictures are shared, the company is invented, and a coding agent wrote the pages. [Watch them side by side](assets/demos/one-brief.mp4), read [the code](examples/one-brief), or print a direction yourself:
+How this was made, so that nobody has to guess: the three directions came out of the generator. We picked these three seeds from 160 because we wanted a film, a magazine and a map. Words, prices and pictures are shared, the company is invented, and a coding agent wrote the pages. [Watch them side by side](https://cdn.jsdelivr.net/gh/shiridharKhatri/Unframe@main/assets/demos/one-brief.mp4), read [the code](examples/one-brief), or print a direction yourself:
 
 ```bash
 npm run unframe -- generate "Create a premium trekking website for Nepal." --seed 151
@@ -86,7 +86,7 @@ npm run unframe -- generate "Create a premium trekking website for Nepal." --see
 ## Before and after
 
 <p align="center">
-  <a href="assets/demos/before-after.mp4"><img src="assets/demos/before-after.gif" width="860" alt="Left, a generic page with purple gradients and identical cards. Right, the same tool library as a wall of drawn tools. The same tool is searched and reserved on both sides" /></a>
+  <a href="https://cdn.jsdelivr.net/gh/shiridharKhatri/Unframe@main/assets/demos/before-after.mp4"><img src="assets/demos/before-after.gif" width="860" alt="Left, a generic page with purple gradients and identical cards. Right, the same tool library as a wall of drawn tools. The same tool is searched and reserved on both sides" /></a>
 </p>
 
 A neighbourhood tool library, redesigned. Search, filters, reservations and the three-tool limit run on [the same file](examples/before-after/src/useLibrary.js) in both versions, and the same test passes on both. We wrote the page on the left ourselves, as the kind of page this project is against.
@@ -94,7 +94,7 @@ A neighbourhood tool library, redesigned. Search, filters, reservations and the 
 ## Motion and parallax
 
 <p align="center">
-  <a href="assets/demos/parallax-preview.mp4"><img src="assets/demos/parallax-preview.gif" width="640" alt="Scrolling through the expedition opening: stars fade, the mountain lights up and the forest rises in front of it" /></a>
+  <a href="https://cdn.jsdelivr.net/gh/shiridharKhatri/Unframe@main/assets/demos/parallax-preview.mp4"><img src="assets/demos/parallax-preview.gif" width="640" alt="Scrolling through the expedition opening: stars fade, the mountain lights up and the forest rises in front of it" /></a>
 </p>
 
 Five independent layers from night to first light, scrolled forwards and backwards. The library documents **111 techniques, 90 of them with finished code**: depth scenes, line and letter reveals, image dissolves, pinned stories, shared elements, shaders and 3D.
@@ -110,12 +110,12 @@ The files are copied into your project and are yours. Most need no library. Text
 
 | Scroll storytelling | Interface transitions |
 |:---:|:---:|
-| <a href="assets/demos/scroll-storytelling.mp4"><img src="assets/demos/scroll-storytelling.gif" alt="A contour map travels along its route while the page scrolls" /></a> | <a href="assets/demos/interface-transitions.mp4"><img src="assets/demos/interface-transitions.gif" alt="Tools on a wall rearrange as they are filtered and reserved" /></a> |
+| <a href="https://cdn.jsdelivr.net/gh/shiridharKhatri/Unframe@main/assets/demos/scroll-storytelling.mp4"><img src="assets/demos/scroll-storytelling.gif" alt="A contour map travels along its route while the page scrolls" /></a> | <a href="https://cdn.jsdelivr.net/gh/shiridharKhatri/Unframe@main/assets/demos/interface-transitions.mp4"><img src="assets/demos/interface-transitions.gif" alt="Tools on a wall rearrange as they are filtered and reserved" /></a> |
 
 ## Icons that react
 
 <p align="center">
-  <a href="assets/demos/kubai-interactions.mp4"><img src="assets/demos/kubai-interactions.gif" width="640" alt="Kubai icons moving as the pointer passes over them" /></a>
+  <a href="https://cdn.jsdelivr.net/gh/shiridharKhatri/Unframe@main/assets/demos/kubai-interactions.mp4"><img src="assets/demos/kubai-interactions.gif" width="640" alt="Kubai icons moving as the pointer passes over them" /></a>
 </p>
 
 Interface icons come from [Kubai Icons](https://icons.kubai.design/) only, in one style per project. They move because a control was hovered, focused, pressed or changed state, never in a loop. `/icons` moves a project over from Lucide, Heroicons, Font Awesome and others, and checks each name against the installed package. [Icons](docs/kubai-icons.md)
@@ -226,7 +226,7 @@ A seed fixes the direction, not the code. Two agents with the same seed get the 
 They hold up on phones, where parallax gets shorter and pinned scenes let go:
 
 <p align="center">
-  <a href="assets/demos/mobile-preview.mp4"><img src="assets/demos/mobile-preview.gif" width="640" alt="The expedition, the map and the tool wall on phone screens" /></a>
+  <a href="https://cdn.jsdelivr.net/gh/shiridharKhatri/Unframe@main/assets/demos/mobile-preview.mp4"><img src="assets/demos/mobile-preview.gif" width="640" alt="The expedition, the map and the tool wall on phone screens" /></a>
 </p>
 
 Run them yourself:

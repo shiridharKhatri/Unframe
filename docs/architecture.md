@@ -24,7 +24,7 @@ flowchart LR
   D[references/*.md] --> B
   E[packages/*] --> B
   F[techniques.json<br/>slop.json] -->|become tables| B
-  B --> G["skills/&lt;name&gt;/"]
+  B --> G["skills/everything/<br/>and 14 more"]
   G --> H[SKILL.md]
   G --> I[references/]
   G --> J[scripts/unframe.mjs + lib/]

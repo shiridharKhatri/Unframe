@@ -25,7 +25,9 @@ The generator proposed the directions. We looked at several and chose; the seed 
 
 The films in [`assets/demos`](../assets/demos) are recorded from these sites by a script. Chromium scrolls, hovers and clicks through the real pages at 60 frames a second. Clips are cut, not sped up. Two things are added: a mouse pointer, because an automated browser has none, and the title card at the end of the showreel.
 
-You need `ffmpeg` and `cwebp`.
+GitHub offers committed MP4 files as downloads only. The links in the README therefore open the same files through [jsDelivr](https://www.jsdelivr.com), a public mirror of GitHub, where they play.
+
+To record them again you need `ffmpeg` and `cwebp`.
 
 ```bash
 npm run build:sites

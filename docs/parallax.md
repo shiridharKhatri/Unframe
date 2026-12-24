@@ -2,7 +2,7 @@
 
 A scene with things at different distances. A background that scrolls at half speed is not a scene.
 
-See it move: [the film](../assets/demos/parallax-preview.mp4), forwards and backwards, recorded from the [expedition](../examples/himalayan-expedition) and the [cinematic Nepal page](../examples/one-brief/src/cinematic).
+See it move: [the film](https://cdn.jsdelivr.net/gh/shiridharKhatri/Unframe@main/assets/demos/parallax-preview.mp4), forwards and backwards, recorded from the [expedition](../examples/himalayan-expedition) and the [cinematic Nepal page](../examples/one-brief/src/cinematic).
 
 ## A layered scene
 

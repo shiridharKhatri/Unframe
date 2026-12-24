@@ -35,6 +35,8 @@ for (const [page, body] of text) {
     links++;
     if (/^https?:/.test(target)) {
       external.set(target, page);
+      const mirrored = target.match(/^https:\/\/cdn\.jsdelivr\.net\/gh\/shiridharKhatri\/Unframe@main\/(.+)$/);
+      if (mirrored && !exists(path.join(root, mirrored[1]))) problems.push(`${page}: ${target} mirrors a file that does not exist`);
       continue;
     }
     const [file, anchor] = target.split('#');
