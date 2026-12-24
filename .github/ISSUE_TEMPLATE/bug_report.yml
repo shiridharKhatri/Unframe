@@ -1,0 +1,43 @@
+name: Bug
+description: A script, an effect, a check or an example does something wrong
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected, what you got. Paste error messages as text.
+    validations:
+      required: true
+  - type: input
+    id: call
+    attributes:
+      label: What you called
+      placeholder: "/parallax the hero   or   npm run unframe -- scan ."
+    validations:
+      required: true
+  - type: dropdown
+    id: part
+    attributes:
+      label: Which part
+      options: [A skill, Design engine or memory, A motion effect, Icon migration, Scan or browser checks, An example or the showcase, Documentation, Not sure]
+    validations:
+      required: true
+  - type: input
+    id: seed
+    attributes:
+      label: Seed, if there is one
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      placeholder: "macOS 27, Node 22.20, Claude Code 2.1, React 19 with Vite, Safari"
+    validations:
+      required: true
+  - type: checkboxes
+    id: private
+    attributes:
+      label: Before you send
+      options:
+        - label: There are no keys, customer data or private code in this report
+          required: true

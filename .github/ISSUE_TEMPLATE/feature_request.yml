@@ -1,0 +1,28 @@
+name: Idea
+description: A new direction, technique, generic pattern, check or skill behaviour
+labels: [enhancement]
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What kind of idea
+      options: [Design entry, Motion technique, Generic pattern, Quality check, Change to a skill, Framework support, Something else]
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is missing
+      description: The situation in which you needed it. A real project helps more than a principle.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What you have in mind
+      description: For a design entry, say what it suits, what it clashes with, and how it behaves on a phone.
+  - type: textarea
+    id: sources
+    attributes:
+      label: Sources
+      description: Where the idea comes from. Name other people's work.

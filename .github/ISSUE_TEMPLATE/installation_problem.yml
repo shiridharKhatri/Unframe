@@ -1,0 +1,43 @@
+name: Installation problem
+description: The installer fails, or the agent does not find the skill
+labels: [bug]
+body:
+  - type: input
+    id: command
+    attributes:
+      label: Command
+      placeholder: npx skills add shiridharKhatri/Unframe --skill everything --agent cursor
+    validations:
+      required: true
+  - type: textarea
+    id: output
+    attributes:
+      label: Output
+      description: The full text. Remove private paths if you like.
+      render: text
+    validations:
+      required: true
+  - type: input
+    id: agent
+    attributes:
+      label: Agent and version
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: System and versions
+      description: Operating system, and what `node --version` and `npx skills --version` print
+    validations:
+      required: true
+  - type: textarea
+    id: where
+    attributes:
+      label: Where the files ended up
+      description: For example `.claude/skills/everything`, or nowhere
+  - type: checkboxes
+    id: tried
+    attributes:
+      label: Tried
+      options:
+        - label: I started a new session of the agent after installing
