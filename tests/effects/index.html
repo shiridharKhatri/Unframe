@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Effect tests</title>
+    <style>
+      :root { --ground: oklch(0.96 0 0); --ink: oklch(0.2 0 0); --muted: oklch(0.45 0 0); --accent: oklch(0.5 0.12 40); --time-quick: 60ms; --time-base: 120ms; --time-slow: 180ms; --stagger: 10ms; }
+      body { margin: 0; font: 16px/1.5 system-ui; }
+      #space { height: 60vh; }
+      #after { height: 160vh; }
+    </style>
+  </head>
+  <body>
+    <div id="space"></div>
+    <div id="root"></div>
+    <div id="after"></div>
+    <script type="module" src="./run.js"></script>
+  </body>
+</html>

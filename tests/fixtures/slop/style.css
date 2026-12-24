@@ -1,0 +1,33 @@
+:root{--radius:0.5rem}
+body{font-family:Inter,sans-serif}
+h1{background:linear-gradient(90deg,#6366f1,#a855f7);-webkit-background-clip:text;background-clip:text;font-size:4rem}
+.hero{background:linear-gradient(135deg,#4f46e5,#9333ea)}
+.blob{filter:blur(80px)}
+.a{backdrop-filter:blur(8px);border-radius:16px;border:1px solid #333;box-shadow:0 10px 30px rgba(0,0,0,.2)}
+.b{backdrop-filter:blur(8px);border-radius:16px;border:1px solid #333;box-shadow:0 10px 30px rgba(0,0,0,.2)}
+.c{backdrop-filter:blur(8px);border-radius:16px;border:1px solid #333;box-shadow:0 10px 30px rgba(0,0,0,.2)}
+.d{border-radius:16px;border:1px solid #333;box-shadow:0 10px 30px rgba(0,0,0,.2)}
+.e{border-radius:16px;border:1px solid #333;box-shadow:0 10px 30px rgba(0,0,0,.2)}
+.f{border-radius:16px;border:1px solid #333}
+.g{border:1px solid #333;border-left:4px solid #6366f1}
+.h{border:1px solid #333}
+.p1{border-radius:9999px}.p2{border-radius:9999px}.p3{border-radius:9999px}.p4{border-radius:9999px}.p5{border-radius:9999px}
+.k1{text-transform:uppercase;letter-spacing:.1em}.k2{text-transform:uppercase;letter-spacing:.1em}.k3{text-transform:uppercase;letter-spacing:.1em}.k4{text-transform:uppercase;letter-spacing:.1em}.k5{text-transform:uppercase;letter-spacing:.1em}
+.bento{grid-column:span 2;border-radius:16px}
+section.one{padding:96px 0}section.two{padding:96px 0}section.three{padding:96px 0}section.four{padding:96px 0}
+.container{max-width:1200px}
+.mockup img{transform:perspective(1000px) rotateX(12deg)}
+body::before{content:"";position:fixed;inset:0;background:url(noise.svg)}
+.lines{background-image:linear-gradient(#ccc 1px,transparent 1px);background-size:40px 40px}
+.card:hover{transform:scale(1.05)}.tile:hover{transform:scale(1.05)}.box:hover{transform:scale(1.05)}
+.card{transition:all .3s ease}.tile{transition:all .3s ease}.box{transition:all .3s ease}
+.x1{transition:opacity .3s ease}.x2{transition:color .3s ease}.x3{transition:transform .3s ease}
+@keyframes fadeUp{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
+.r1{animation:fadeUp .6s ease}.r2{animation:fadeUp .6s ease}.r3{animation:fadeUp .6s ease}.r4{animation:fadeUp .6s ease}
+.pulse{animation:pulse 2s infinite}.float{animation:float 3s infinite}.spin2{animation:spin 9s infinite}.glow{animation:glow 3s infinite}
+@keyframes pulse{to{opacity:.5}}
+.reveal{opacity:0}
+body{cursor:none}
+.d1{animation-delay:.1s}.d2{animation-delay:.2s}.d3{animation-delay:.3s}.d4{animation-delay:.4s}.d5{animation-delay:.5s}
+.preloader{position:fixed;inset:0}
+.i:nth-child(1){animation-delay:.1s}.i:nth-child(2){animation-delay:.2s}.i:nth-child(3){animation-delay:.3s}

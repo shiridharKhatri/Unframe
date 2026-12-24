@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Template page with planted patterns</title><meta name="viewport" content="width=device-width">
+<style>
+*{box-sizing:border-box}body{margin:0;font:16px/1.5 sans-serif;color:#111;background:#fff}
+section{padding:96px 24px;max-width:1200px;margin:auto;position:relative}
+.hero{text-align:center}.hero h1{font-size:56px;line-height:1.1;margin:8px 0}
+.eyebrow{text-transform:uppercase;letter-spacing:.12em;font-size:12px;color:#6d28d9}
+.hero a{display:inline-block;padding:12px 24px;border-radius:12px;background:#6d28d9;color:#fff}
+.pale{color:#b5b5c0}
+.blob{position:absolute;width:300px;height:300px;border-radius:40% 60% 70% 30%/40% 50% 60% 50%;background:#e9d5ff;z-index:-1;top:0;left:0}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.card{border:1px solid #ddd;border-radius:16px;padding:24px;box-shadow:0 4px 12px rgb(0 0 0/.1)}
+.tile{width:48px;height:48px;border-radius:12px;background:#ede9fe;display:grid;place-items:center}
+.inner{border:1px solid #ddd;border-radius:12px;padding:16px;margin-top:12px;min-height:70px}
+@media(max-width:600px){.grid{grid-template-columns:1fr}}
+</style></head><body><main>
+<section class="hero"><div class="blob"></div><p class="eyebrow">The new standard</p><h1>Work <em>smarter</em> with less</h1><p>One place for your whole team.</p><a href="#features">Start now →</a> <a href="#pricing">See more →</a></section>
+<section class="logos"><h2>Trusted by teams</h2><p class="pale">Names of companies would stand here in light grey.</p></section>
+<section class="features" id="features"><p class="eyebrow">Features</p><h2>All you need</h2><div class="grid">
+<article class="card"><div class="tile"><svg width="24" height="24"><circle cx="12" cy="12" r="9"/></svg></div><h3>Fast</h3><p>It is fast.</p><div class="inner">More</div></article>
+<article class="card"><div class="tile"><svg width="24" height="24"><circle cx="12" cy="12" r="9"/></svg></div><h3>Safe</h3><p>It is safe.</p><div class="inner">More</div></article>
+<article class="card"><div class="tile"><svg width="24" height="24"><circle cx="12" cy="12" r="9"/></svg></div><h3>Simple</h3><p>It is simple.</p><div class="inner">More</div></article></div><a href="#pricing">All features →</a></section>
+<section class="testimonials"><p class="eyebrow">Steps</p><h2>Loved by customers</h2><div><span>01</span> <span>02</span> <span>03</span></div></section>
+<section class="pricing" id="pricing"><h2>Pricing</h2><p>Free</p></section>
+<section class="faq"><h2>Questions</h2><p>Ask us.</p></section>
+<section class="cta"><h2>Ready to start?</h2><button><svg width="20" height="20"><path d="M2 10h16"/></svg></button></section>
+</main></body></html>
