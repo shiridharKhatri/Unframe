@@ -1,0 +1,5 @@
+interface:
+  display_name: "Unframe parallax"
+  short_description: "Builds real multi-layer parallax and depth, with independently moving layers, masked windows, pointer depth, camera moves, depth-map photos and layered type, pl"
+policy:
+  allow_implicit_invocation: true

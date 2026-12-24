@@ -1,0 +1,72 @@
+/* Effects that need no JavaScript. Everything is inside @supports or a no-preference query, so the resting state is always complete. */
+
+@media (prefers-reduced-motion: no-preference) {
+  /* css-native-parallax: <img class="uf-drift" style="--drift: 40px"> inside any scroller */
+  @supports (animation-timeline: view()) {
+    .uf-drift {
+      animation: uf-drift linear both;
+      animation-timeline: view();
+    }
+    .uf-rise {
+      animation: uf-rise linear both;
+      animation-timeline: view();
+      animation-range: entry 10% cover 35%;
+    }
+    .uf-open {
+      animation: uf-open linear both;
+      animation-timeline: view();
+      animation-range: entry 0% cover 45%;
+    }
+    /* reading-progress: a fixed bar at the top of an article */
+    .uf-progress {
+      position: fixed;
+      inset: 0 0 auto;
+      z-index: 40;
+      height: 3px;
+      background: var(--accent, currentColor);
+      transform-origin: 0 50%;
+      animation: uf-progress linear both;
+      animation-timeline: scroll(root);
+    }
+  }
+
+  /* cross-document: add this to both pages of a multi-page site. Unsupported browsers just navigate. */
+  @view-transition {
+    navigation: auto;
+  }
+  ::view-transition-old(root) {
+    animation: uf-leave var(--time-quick, 160ms) var(--ease-exit, ease-in) both;
+  }
+  ::view-transition-new(root) {
+    animation: uf-arrive var(--time-base, 420ms) var(--ease-enter, ease-out) both;
+  }
+}
+
+@supports not (animation-timeline: scroll()) {
+  .uf-progress {
+    display: none;
+  }
+}
+
+@keyframes uf-drift {
+  from { translate: 0 var(--drift, 40px); }
+  to { translate: 0 calc(var(--drift, 40px) * -1); }
+}
+@keyframes uf-rise {
+  from { translate: 0 var(--travel, 24px); }
+  to { translate: 0 0; }
+}
+@keyframes uf-open {
+  from { clip-path: inset(12% 16%); }
+  to { clip-path: inset(0); }
+}
+@keyframes uf-progress {
+  from { transform: scaleX(0); }
+  to { transform: scaleX(1); }
+}
+@keyframes uf-leave {
+  to { opacity: 0; }
+}
+@keyframes uf-arrive {
+  from { opacity: 0; }
+}

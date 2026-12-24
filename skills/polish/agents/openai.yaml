@@ -1,0 +1,5 @@
+interface:
+  display_name: "Unframe polish"
+  short_description: "Finishes a frontend that is nearly there, covering spacing, alignment, type detail, states, micro-interactions, icon and motion consistency, phone layouts and e"
+policy:
+  allow_implicit_invocation: true

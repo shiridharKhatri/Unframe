@@ -1,0 +1,5 @@
+interface:
+  display_name: "Unframe remix"
+  short_description: "Rebuilds a site in a clearly different creative direction while keeping its content and functions, and proves the difference by comparing at least six design di"
+policy:
+  allow_implicit_invocation: true

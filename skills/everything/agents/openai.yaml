@@ -1,0 +1,5 @@
+interface:
+  display_name: "Unframe everything"
+  short_description: "Designs, builds, animates and checks a complete website or web app frontend from one request, or redesigns an existing one without breaking what it does."
+policy:
+  allow_implicit_invocation: true

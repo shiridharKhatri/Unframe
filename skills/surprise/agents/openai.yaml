@@ -1,0 +1,5 @@
+interface:
+  display_name: "Unframe surprise"
+  short_description: "Creates an unexpected but fitting creative direction and builds it, choosing unusual combinations from curated design systems that still pass usability, accessi"
+policy:
+  allow_implicit_invocation: true

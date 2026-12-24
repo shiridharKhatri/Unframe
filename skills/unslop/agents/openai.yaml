@@ -1,0 +1,5 @@
+interface:
+  display_name: "Unframe unslop"
+  short_description: "Finds and fixes generic, templated or AI-looking patterns in a website or app interface, such as default fonts, purple gradients, identical cards, fade-up every"
+policy:
+  allow_implicit_invocation: true

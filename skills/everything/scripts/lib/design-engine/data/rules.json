@@ -1,0 +1,40 @@
+{
+  "pairs": [
+    { "a": "typographic-mask", "b": "thin-atmosphere", "reason": "Images cannot be read through hairline letters." },
+    { "a": "typographic-mask", "b": "caption-led", "reason": "The type system has no large size to look through." },
+    { "a": "typographic-mask", "b": "high-contrast-didone", "reason": "Thin strokes hide most of the picture." },
+    { "a": "type-monolith", "b": "caption-led", "reason": "A fitted headline contradicts a system without display sizes." },
+    { "a": "type-monolith", "b": "brush-and-plain", "reason": "Brush faces break down when fitted to the viewport." },
+    { "a": "no-image", "b": "contact-sheet", "reason": "The hero is made of pictures." },
+    { "a": "no-image", "b": "depth-landscape", "reason": "The hero needs layered scenery." },
+    { "a": "no-image", "b": "object-on-plinth", "reason": "The hero needs an object to show." },
+    { "a": "no-image", "b": "fashion-editorial", "reason": "The direction is built from photography." },
+    { "a": "single-line", "b": "index-overlay", "reason": "Navigation is hidden and the footer repeats too little to recover from it." },
+    { "a": "single-line", "b": "split-header", "reason": "Routes removed from the header must be listed in the footer." },
+    { "a": "single-line", "b": "corner-words", "reason": "Neither end of the page would list all routes." },
+    { "a": "undertow", "b": "stack-of-sheets", "reason": "Two competing sticky stacks." },
+    { "a": "bottom-dock", "b": "filmstrip-nav", "reason": "Two fixed bars at the base." },
+    { "a": "workspace-status", "b": "bottom-dock", "reason": "Two fixed bars at the base." },
+    { "a": "stacked-posters", "b": "stack-of-sheets", "reason": "The same gesture twice in a row." },
+    { "a": "panorama-pan", "b": "horizontal-gallery", "reason": "Two sideways pins on one page exhaust the visitor." },
+    { "a": "running-text", "b": "monumental-name", "reason": "Two oversized type gestures cancel each other." },
+    { "a": "pixel-terminal", "b": "engraved-capitals", "reason": "Unrelated typographic periods." }
+  ],
+  "single": [
+    { "trait": "pinned", "among": ["hero", "layout", "scrollStructure"], "reason": "Only one part of the page may pin the viewport." },
+    { "trait": "webgl", "among": ["hero", "image", "transition", "layout"], "reason": "Only one part of the page may own the GPU." }
+  ],
+  "forbiddenByKind": {
+    "app": ["pinned", "scroll-linked", "webgl", "video", "three-d"],
+    "docs": ["pinned", "webgl", "video", "three-d"]
+  },
+  "intensityByKind": {
+    "app": [1, 2],
+    "docs": [1, 1],
+    "marketing": [2, 4],
+    "commerce": [2, 4],
+    "editorial": [2, 3],
+    "portfolio": [3, 5],
+    "experience": [4, 6]
+  }
+}

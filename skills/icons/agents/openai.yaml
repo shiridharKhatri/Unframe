@@ -1,0 +1,5 @@
+interface:
+  display_name: "Unframe icons"
+  short_description: "Adds, unifies or migrates interface icons to Kubai Icons, with verified names, hover, focus, press and state animation, accessible labels and reduced motion, re"
+policy:
+  allow_implicit_invocation: true

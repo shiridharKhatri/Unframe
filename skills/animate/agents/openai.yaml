@@ -1,0 +1,5 @@
+interface:
+  display_name: "Unframe animate"
+  short_description: "Adds purposeful motion to an existing page or component, including entrances, scroll scenes, hover and press feedback, text and image animation, using CSS, GSAP"
+policy:
+  allow_implicit_invocation: true

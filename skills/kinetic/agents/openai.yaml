@@ -1,0 +1,5 @@
+interface:
+  display_name: "Unframe kinetic"
+  short_description: "Makes typography the main visual through scale, variable fonts, line, word and character animation, text on paths, moving lines and scroll-linked type, while ke"
+policy:
+  allow_implicit_invocation: true

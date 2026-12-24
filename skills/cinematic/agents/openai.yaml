@@ -1,0 +1,5 @@
+interface:
+  display_name: "Unframe cinematic"
+  short_description: "Turns a page into a scroll-driven story with a storyboard, pinned and sticky scenes, layered depth, image sequences, scroll-tied video, route maps, product asse"
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,5 @@
+interface:
+  display_name: "Unframe redesign"
+  short_description: "Gives an existing website or app a new visual identity, layout and motion while keeping its features, content, routes, forms, authentication, payments, SEO and "
+policy:
+  allow_implicit_invocation: true

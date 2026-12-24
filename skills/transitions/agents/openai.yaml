@@ -1,0 +1,5 @@
+interface:
+  display_name: "Unframe transitions"
+  short_description: "Designs and builds page, route and view transitions with the View Transitions API, shared elements, directional moves, curtains, circular openings, FLIP layout "
+policy:
+  allow_implicit_invocation: true

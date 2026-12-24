@@ -1,0 +1,5 @@
+interface:
+  display_name: "Unframe immersive"
+  short_description: "Adds WebGL, shader and 3D scenes to a site, such as product models with exploded views, terrain, water, fog, image distortion and data points, with lazy loading"
+policy:
+  allow_implicit_invocation: true

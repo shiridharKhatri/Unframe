@@ -1,0 +1,5 @@
+interface:
+  display_name: "Unframe optimize"
+  short_description: "Makes a frontend faster and smoother by measuring first, then improving images, fonts, JavaScript, layout stability and animation cost while keeping the design "
+policy:
+  allow_implicit_invocation: true
