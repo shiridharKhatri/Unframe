@@ -14,9 +14,9 @@ mkdir violin && cd violin
 npx skills add shiridharKhatri/Unframe --skill everything
 ```
 
-The installer asks which agent you use and whether to install for this project or for all. This project is a good answer.
+The installer asks which agents you use and whether to install for this project or for all. Tick every agent you use. For the second question, this project is a good answer.
 
-**3. Start a new session of your agent** in that folder. Agents read their skills when a session starts.
+**3. Start a new session of your agent** in that folder. Agents read their skills when a session starts. Type `/every`: if `/everything` is not offered, [the skill is not where your agent looks](troubleshooting.md).
 
 **4. Ask.** One or two sentences about the subject are worth more than ten about style.
 

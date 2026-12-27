@@ -27,10 +27,23 @@ Keep page titles, descriptions, canonical links, structured data, Open Graph tag
 |---|---|
 | A bug or a new field | Only that, in the existing design |
 | `/polish`, `/animate`, `/icons` | Refine. Identity stays |
+| `/everything`, "make this look better", "looks like AI" | As `/redesign`, unless one small thing was asked or the look should stay |
 | `/redesign` | New structure and look, same functions, brand kept when asked |
 | `/remix` | A different direction, same content |
 
-Small diffs in existing files are easier to review than replacements. Do not upgrade frameworks, change the package manager, or add a component library along the way. Add a dependency only when it is used, and name it in the report.
+## When the look should change
+
+The usual failure is new colours and fonts on the old blocks. The page still reads as the template it was.
+
+1. Before any edit write two lists. **Stays**: every function, link, form, name and fact. **Goes**: the opening, the order of the sections, and each block shape, named plainly ("three icon cards", "grid of equal cards", "centred headline with a button").
+2. Build the new structure first, in greys, without effects. Compare the first screen and the longest section with the old ones. If someone could say "same page, restyled", start the layout again.
+3. Give the main content a form from its own world: a departures board, a room plan, a contact sheet, a route drawn to scale. A card grid with another border is still a card grid, and so is a list of rows that each carry a tag, a status pill and a button. Show state through the thing itself: an empty seat in the plan, a missing print, a struck-out line.
+4. Make one picture carry the first screen. No photographs? Draw the real items as large flat shapes in SVG, or let the lettering, a map or a plan be the picture. A headline beside a box of facts is the template again.
+5. Of the concepts, the one that feels safest is usually the old page in other colours. For a public site take the one you can describe as a picture in a single sentence. Tools for daily work are the exception.
+6. Rewrite empty phrases with facts that are already on the site. Facts you do not have are questions for the person, not inventions. That includes small promises such as "no deposit" or "checked every week", and item numbers.
+7. Then type, colour and motion.
+
+Keep logic changes small and easy to review. Markup and styles may be replaced. Do not upgrade frameworks, change the package manager, or add a component library along the way. Add a dependency only when it is used, and name it in the report.
 
 ## Afterwards
 

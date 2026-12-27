@@ -9,9 +9,12 @@ First public version, 0.1.0 in `package.json`. Nothing has been tagged or publis
 ### Fixed
 
 - The opening of the Himalayan expedition stuttered on large windows. The browser now holds the stage, and dawn fades a finished night picture instead of running five filters
+- Asked to improve an existing site, the skills often only recoloured the old blocks. They now decide first what stays and which block shapes go, build the structure before the colours, and check the result against a short list of giveaways
 
 ### Added
 
+- `scan` finds monospace labels used for effect
+- Tested in the Antigravity command line
 - `gsapStory` takes `track`, for a stage held by `position: sticky`
 - Fifteen skills, built from shared sources so that each installs alone
 - Design engine with seeds, clash rules, storyboards and design tokens

@@ -8,7 +8,7 @@ node <skill-dir>/scripts/unframe.mjs verify http://localhost:5173 --out .unframe
 
 The folder is kept out of git. When you may not change the project, as in `/audit`, use a temporary folder outside it.
 
-Needs Playwright in the project (`npm install -D playwright` and `npx playwright install chromium`). Ask before installing it in someone's project. Without it the command says so and exits with code 3; continue with `scan` and a manual look, and report what was not checked.
+Needs Playwright in the project (`npm install -D playwright` and `npx playwright install chromium`). Ask before installing it in someone's project. Without it the command says so and exits with code 3; continue with `scan`, open the page with your own browser tool if you have one, look at pictures at 390 and 1280px, and report what was not checked.
 
 It loads the page at several widths and reports:
 

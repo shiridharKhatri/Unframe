@@ -129,8 +129,8 @@ Spot it: Heading contains a single em or span with a different colour or style. 
 **01, 02, 03 on unordered things** (`numbered-everything`, measured by verify)
 Spot it: Leading zero numerals before items that are not steps. Why it hurts: Suggests sequence that does not exist. Fine when: Real steps, chapters, plates. Instead: Names; icons that act; nothing. Fix: Remove numerals unless order changes meaning.
 
-**Monospace for a technical feel** (`mono-labels`, judged)
-Spot it: Mono font on dates, tags or captions in non-technical subject. Why it hurts: Costume, not information. Fine when: Code, coordinates, aligned figures. Instead: Tabular figures in the text face; Small text in the same family with real units. Fix: Use font-variant-numeric in the main face.
+**Monospace for a technical feel** (`mono-labels`, measured by scan)
+Spot it: Five or more labels, tags, dates, captions or buttons set in a monospace face. Why it hurts: Costume, not information. Fine when: Code, coordinates, aligned figures. Instead: Tabular figures in the text face; Small text in the same family with real units. Fix: Use font-variant-numeric in the main face.
 
 **Oversized headline with crushed leading** (`tight-huge-type`, measured by verify)
 Spot it: Computed line height under 0.9 with more than one line and descenders. Why it hurts: Lines collide at some widths. Fine when: Caps-only posters. Instead: Leading 0.95 to 1.05 for mixed case; A condensed width instead of negative tracking. Fix: Raise line-height and test all breakpoints.

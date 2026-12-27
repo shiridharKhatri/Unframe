@@ -48,7 +48,7 @@ Last full run: 24 December 2026, macOS, Node 22.19.
 | Check | Result |
 |---|---|
 | Format, links, imports | 15 of 15 skills, also with the official validator |
-| Unit tests | 51 of 51 |
+| Unit tests | 52 of 52 |
 | Links, anchors, pictures and commands in the documentation | no problems |
 | Real installs into temporary projects | 8 of 8, one of them after the source folder was gone |
 | Effects in Chromium and WebKit, desktop, phone and reduced motion | 92 of 92 in each of five setups |
@@ -73,7 +73,7 @@ Two random seeds can still land close together. `concepts`, `remix` and the memo
 
 ## Not verified
 
-- Skills inside Antigravity, Cursor, Gemini CLI, Copilot, OpenCode, Windsurf, Cline and Kiro.
+- Skills inside the Antigravity editor, Cursor, Gemini CLI, Copilot, OpenCode, Windsurf, Cline and Kiro.
 - Projects in Next.js, Vue, Nuxt, Svelte, SvelteKit and Astro.
 - Firefox, real phones and screen readers. Phone checks use an emulated phone.
 - Speed for real visitors. All timings are lab numbers.

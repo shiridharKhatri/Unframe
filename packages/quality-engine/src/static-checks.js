@@ -93,6 +93,15 @@ export const staticChecks = {
       .map(([r, family]) => at(r, `${r.selector} uses ${family.split(',')[0]}`));
   },
   'css:uppercase-density': ({ rules }) => when(rules.filter((r) => get(r, 'text-transform') === 'uppercase' && px(get(r, 'letter-spacing') ?? '0') > 0).map((r) => at(r, r.selector)), 5),
+  'css:mono-labels': ({ rules }) => {
+    const variables = new Map(rules.flatMap((r) => r.declarations.filter((d) => d.property.startsWith('--')).map((d) => [d.property, d.value])));
+    const family = (r) => (get(r, 'font-family') ?? get(r, 'font') ?? '').replace(/var\((--[\w-]+)[^)]*\)/g, (_, name) => variables.get(name) ?? '');
+    // code is what these faces are for
+    const labels = rules
+      .filter((r) => /\bmono(space)?\b|\b(Menlo|Consolas|Courier)\b/i.test(family(r)) && !inside(r, /@font-face/))
+      .flatMap((r) => r.selector.split(',').map((s) => s.trim()).filter((s) => !/\b(code|pre|kbd|samp|terminal|console|editor)\b/i.test(s)).map((s) => at(r, `${s} is set in a monospace face`)));
+    return when(labels, 5);
+  },
   'css:text-wrap': ({ rules }) => {
     const headings = rules.find((r) => /(^|[\s,])h1\b/.test(r.selector));
     const wrapped = rules.some((r) => /balance|pretty/.test(get(r, 'text-wrap') ?? get(r, 'text-wrap-style') ?? ''));

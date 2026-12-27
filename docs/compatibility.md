@@ -12,7 +12,7 @@ What we know, and how we know it.
 |---|---|---|---|---|
 | Claude Code 2.1.322 | `--agent claude-code` | `/everything` | Tested successfully | Tested on macOS |
 | Codex 0.180.0 | `--agent codex` | `$everything` | Tested successfully | Tested on macOS |
-| Antigravity | `--agent antigravity` | `/everything` | Supported by installer | Not run |
+| Antigravity command line 1.6.3 | `--agent antigravity` | `/everything` | Tested successfully | Tested on macOS. The Antigravity editor reads the same folder, but was not run |
 | Cursor | `--agent cursor` | `/everything` | Supported by installer | Not run |
 | Gemini CLI | `--agent gemini-cli` | “Use the everything skill: …” | Supported by installer | Not run. The agent decides when to load the skill |
 | GitHub Copilot | `--agent github-copilot` | `/everything` in VS Code | Supported by installer | Not run. May need a [copy step](installation.md#github-copilot) |
@@ -24,7 +24,7 @@ What we know, and how we know it.
 
 The way to call a skill in an agent we have not run comes from its maker’s documentation in December 2026 and may change.
 
-The two tests asked the agent to load the skill and use it in an empty project. They do not say that every one of the fifteen skills was run in both agents, or that two agents produce equally good sites.
+In Claude Code and Codex the test was an empty project, in Antigravity two existing pages that `/everything` redesigned. This does not say that every one of the fifteen skills was run in each agent, or that two agents produce equally good sites.
 
 ## What the agent needs
 

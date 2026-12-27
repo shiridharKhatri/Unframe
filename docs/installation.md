@@ -10,6 +10,8 @@ npx skills add shiridharKhatri/Unframe
 
 It asks which skills, which agents, and whether to install for this project or for all.
 
+Tick every agent you use. Claude Code reads `.claude/skills`; Antigravity, Codex and most others read `.agents/skills`. A skill installed for one of them only is invisible to the other, and the installer still says that all went well.
+
 ## Without questions
 
 | You want | Command |

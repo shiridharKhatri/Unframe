@@ -132,10 +132,10 @@ Requires Node.js. The current installer asks for 22.20 or later, the skills' own
 npx skills add shiridharKhatri/Unframe
 ```
 
-It asks which of the fifteen skills you want and for which agents. To skip the questions:
+It asks which of the fifteen skills you want and for which agents. **Tick every agent you use**: each one looks in its own folder, and a skill installed for one can be invisible to another. To skip the questions, name them:
 
 ```bash
-npx skills add shiridharKhatri/Unframe --skill everything --agent claude-code --yes
+npx skills add shiridharKhatri/Unframe --skill everything --agent claude-code --agent antigravity --yes
 ```
 
 `--skill '*'` takes all of them, `--global` installs for all your projects. Everything else, including updates, removal, manual installs and local copies, is in [docs/installation.md](docs/installation.md).
@@ -146,7 +146,8 @@ npx skills add shiridharKhatri/Unframe --skill everything --agent claude-code --
 |---|---|---|
 | Claude Code | `/everything …` | **Tested successfully**, 2.1.322 |
 | Codex | `$everything …` | **Tested successfully**, 0.180.0 |
-| Antigravity, Cursor, Cline | `/everything …` | Supported by installer |
+| Antigravity | `/everything …` | **Tested successfully**, command line 1.6.3 |
+| Cursor, Cline | `/everything …` | Supported by installer |
 | Windsurf | `@everything …` | Supported by installer |
 | Gemini CLI, OpenCode | “Use the everything skill: …” | Supported by installer |
 | GitHub Copilot, Kiro | `/everything …` | Supported by installer, may need a [copy step](docs/installation.md#kiro) |
@@ -257,7 +258,7 @@ The showcase opens at http://localhost:5180 with the examples inside (Node 22.12
 
 ## Limits worth knowing
 
-- Eight of the ten agents have only been checked as far as installation.
+- Seven of the ten agents have only been checked as far as installation.
 - React with Vite is built and tested here. Next.js, Vue, Svelte and Astro have [written guidance](docs/frameworks.md), not a tested project.
 - Browser checks run in Chromium and WebKit, on an emulated phone. Automated accessibility checks find a part of the problems. Test with real people and devices.
 - There is no release yet. The version is 0.1.0 and things can still move.

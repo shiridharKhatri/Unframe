@@ -62,3 +62,10 @@ test('scores need evidence and are capped by failed checks', () => {
   assert.equal(empty.total, null);
   assert.match(empty.basis, /No browser checks were run/);
 });
+
+test('monospace labels are found through variables, and code is left alone', () => {
+  const check = (css) => staticChecks['css:mono-labels']({ rules: parseCss(css, 'a.css') });
+  assert.equal(check(':root{--m:"JetBrains Mono",monospace}.a,.b,.c,.d{font-family:var(--m)}.e{font:400 1rem/1.5 var(--m)}').length, 5);
+  assert.equal(check('code,pre,kbd,samp,.code,.terminal,pre code{font-family:Menlo,monospace}').length, 0);
+  assert.equal(check('.a,.b{font-family:monospace}.c{font-family:Georgia}').length, 0);
+});

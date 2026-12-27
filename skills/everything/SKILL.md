@@ -23,6 +23,11 @@ Paths in this file are relative to the folder that contains it. Commands in `cod
 - Interface icons come from Kubai Icons only: [references/icons.md](references/icons.md).
 - A request for a small fix in a project with a saved identity is a small fix. Run `inspect`, keep the design, change only what was asked.
 - Read a reference when you reach its stage, not all at the start.
+- One direction at a time. If another design skill is active for the same job, take the direction from this one: two mixed together give an average.
+
+## A site that already exists
+
+"Make this look better" means a redesign, unless the person names one small thing or wants to keep the look. Recolouring the old blocks is the most common way to fail. Before the first edit, write down what **stays** (functions, links, forms, facts) and which block shapes **go** (the opening, the card grids, the section order). Structure first, in greys, then type and colour. Steps: [references/existing-projects.md](references/existing-projects.md), "When the look should change".
 
 ## Stages
 
@@ -63,7 +68,7 @@ Keep a checklist. Skip a stage only when it does not apply, and say so at the en
 23. *Accessibility.* [references/accessibility.md](references/accessibility.md)
 24. *Performance.* [references/performance.md](references/performance.md)
 25. *Browser.* `verify <url> --out .unframe/review --full`
-26. *Screenshots.* Look at them. If you cannot, say so.
+26. *Screenshots.* Look at them. If `verify` cannot run, use your own browser tool: open the page, take pictures at 390 and 1280px, top and middle. If you cannot look at all, say so.
 27. *Improve.* Weakest category first, up to three rounds.
 28. *Final verification.* Build, lint and existing tests, compared with stage 2. `scan .` again.
 
@@ -75,6 +80,17 @@ Keep a checklist. Skip a stage only when it does not apply, and say so at the en
 ## Technology for new projects
 
 If the person has no preference: React, Vite, JavaScript, plain CSS with custom properties, Fontsource fonts, Kubai Icons, GSAP only when a pinned story needs it. A page with little interaction can be plain HTML and CSS. In an existing project use what is there.
+
+## Before you call it done
+
+`scan .` again, and look at the page as a stranger. These give a page away even when each looks tasteful. Remove them, or say in the report which fact about the subject asks for them:
+
+- Small labels in monospace or spaced capitals. "01 / 02 / 03" on things that have no order.
+- Every section built alike: heading, a line of text, a grid of equal boxes. A headline beside a card with three figures. Three steps with icons.
+- Near-black or cream with one accent colour and an elegant serif, one word in italics.
+- Hairline boxes, pills, badges and status dots, above all the same set repeated on every row.
+- Everything fading up. Dots that pulse. Grain and glow.
+- Words any competitor could use, and numbers nobody gave you.
 
 ## Done means
 
