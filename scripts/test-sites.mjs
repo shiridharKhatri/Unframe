@@ -15,6 +15,12 @@ const SLOW = process.argv.includes('--slow') ? Number(process.argv[process.argv.
 const need = (value, message) => {
   if (!value) throw new Error(message);
 };
+/** A frozen page never answers, and Playwright waits for it without end. Better a named failure than a silent half hour. */
+const within = (seconds, work) => {
+  let timer;
+  const limit = new Promise((_, reject) => (timer = setTimeout(() => reject(new Error(`no answer for ${seconds * SLOW} seconds, the page or browser is frozen`)), seconds * SLOW * 1000)));
+  return Promise.race([work, limit]).finally(() => clearTimeout(timer));
+};
 const until = async (fn, message, time = 4000) => {
   const end = Date.now() + time * SLOW;
   while (Date.now() < end) {
@@ -303,8 +309,10 @@ export async function testSites(args = []) {
     const planted = ['centred-hero', 'accent-word', 'eyebrow', 'equal-triplet', 'icon-tile', 'nested-cards', 'blob', 'arrow-suffix', 'fake-numbers', 'section-order', 'contrast', 'unnamed-control'];
     await Promise.all(['slop-rendered', 'considered'].map(async (name) => {
       const server = await serve(path.join(root, 'tests/fixtures', name));
-      const result = summarise(await verify(server.url, { sizes: [390, 1280] }));
+      const run = await within(90, verify(server.url, { sizes: [390, 1280] })).catch((error) => fail(`fixture "${name}": ${error.message.split('\n')[0]}`));
       server.close();
+      if (!run) return;
+      const result = summarise(run);
       report[`fixture ${name}`] = { failures: result.failures.length, patterns: result.slop.map((s) => s.id) };
       const missed = planted.filter((c) => !result.checks.includes(`dom:${c}`));
       const good = name === 'considered' ? !result.failures.length && !result.slop.length : !missed.length;
@@ -326,9 +334,11 @@ export async function testSites(args = []) {
         const errors = [];
         page.on('pageerror', (e) => errors.push(e.message));
         try {
-          await page.goto(server.url + sub, { waitUntil: 'load' });
-          await page.waitForTimeout(400);
-          await run(page, context);
+          await within(60, (async () => {
+            await page.goto(server.url + sub, { waitUntil: 'load' });
+            await page.waitForTimeout(400);
+            await run(page, context);
+          })());
           need(!errors.length, errors.join('; '));
           console.log(`ok   ${site}: ${name}`);
           return { name, ok: true };
@@ -336,19 +346,20 @@ export async function testSites(args = []) {
           fail(`${site}: ${name}: ${error.message.split('\n')[0]}`);
           return { name, ok: false, detail: error.message.split('\n')[0] };
         } finally {
-          await context.close();
+          await within(10, context.close()).catch(() => {});
         }
       }),
     );
-    await browser.close();
+    await within(10, browser.close()).catch(() => {});
     server.close();
     report[site] = { journeys: done };
   };
 
   const inspect = async ({ id: site, dir, page: sub }) => {
     const server = await serve(dir);
-    const run = await verify(server.url + sub, { full: true, out: args.includes('--shots') ? path.join(root, 'test-results/shots') : null, name: path.basename(site) });
+    const run = await within(150, verify(server.url + sub, { full: true, out: args.includes('--shots') ? path.join(root, 'test-results/shots') : null, name: path.basename(site) })).catch((error) => fail(`${site}: nine widths: ${error.message.split('\n')[0]}`));
     server.close();
+    if (!run) return;
     const result = summarise(run);
     Object.assign(report[site], {
       failures: result.failures,
