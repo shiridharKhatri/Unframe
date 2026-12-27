@@ -80,7 +80,7 @@ export default ({ need, until, text, scrollToNode }) => ({
       await page.locator('.manual nav a', { hasText: 'Troubleshooting' }).click();
       await until(async () => (await text(page, '.manual article h2')) === 'Troubleshooting', 'page does not open');
       need(page.url().endsWith('#manual-troubleshooting'), 'no address for the page');
-      await page.locator('.manual article a', { hasText: 'your agent looks' }).click();
+      await page.locator('.manual article a[href="#manual-installation"]').first().click();
       await until(async () => (await text(page, '.manual article h2')) === 'Install', 'links between documents fail');
     },
     async 'the examples open from the page'(page) {

@@ -6,7 +6,7 @@
 npx skills add shiridharKhatri/Unframe --skill everything --agent antigravity --yes
 ```
 
-Then start a new session in that folder; agents read skills at the start. Claude Code reads `.claude/skills`, Antigravity and Codex read `.agents/skills`. In Codex write `$everything`, in Windsurf `@everything`.
+Then start a new session in that folder; agents read skills at the start. Claude Code reads `.claude/skills`, Antigravity and Codex read `.agents/skills`; here is [the list of agents and their names](installation.md). In Codex write `$everything`, in Windsurf `@everything`.
 
 **Another design skill answers instead.** If you have several, the agent may pick or mix them. Call this one by name with `/everything`, and say "use only this skill for the design".
 
